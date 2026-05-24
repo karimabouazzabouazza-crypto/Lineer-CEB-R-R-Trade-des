@@ -1,3 +1,4 @@
+Projede HTML tabanlı mini arayüz demo sistemi de geliştirilmiştir.
 HTML kodu arayüzü için :
 <!DOCTYPE html>
 <html lang="tr">
